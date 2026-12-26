@@ -1,0 +1,1 @@
+Adicione aqui valenca-ba.jpg e ifba-campus-valenca.jpg para substituir os placeholders visuais.
